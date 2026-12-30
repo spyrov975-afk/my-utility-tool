@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 435" role="img" aria-labelledby="title desc">
+ <title id="title">TreeClasp — tie your tests to the exact Git working tree</title>
+ <desc id="desc">A terminal verifies a receipt as fresh, then marks it stale after a tracked file is edited.</desc>
+ <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08151e"/><stop offset="1" stop-color="#132333"/></linearGradient></defs>
+ <rect width="1000" height="435" rx="24" fill="url(#bg)"/>
+ <rect x="31" y="28" width="94" height="87" rx="18" fill="#102d32" stroke="#48d9ad"/>
+ <g fill="none" stroke="#62e8b5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M54 52h14v24h24V52h10"/><path d="M69 76v15h24V76"/></g>
+ <circle cx="54" cy="52" r="6" fill="#62e8b5"/><circle cx="102" cy="52" r="6" fill="#62e8b5"/>
+ <g font-family="system-ui, -apple-system, sans-serif"><text x="148" y="66" font-size="46" font-weight="800" fill="#f4fbfc">TreeClasp</text><text x="150" y="99" font-size="23" fill="#b4cbd4">Git change receipts for trusted local reviews</text>
+ <rect x="795" y="37" width="169" height="36" rx="18" fill="#224735"/><text x="879" y="61" fill="#a0f0b9" text-anchor="middle" font-size="17" font-weight="700">MIT · zero deps</text></g>
+ <rect x="32" y="142" width="936" height="263" rx="19" fill="#080d15" stroke="#36515d"/>
+ <path d="M33 192h935" stroke="#243b49"/><circle cx="57" cy="168" r="6" fill="#e86666"/><circle cx="77" cy="168" r="6" fill="#e5b65e"/><circle cx="97" cy="168" r="6" fill="#67d6a3"/>
+ <text x="500" y="172" font-family="system-ui, sans-serif" font-size="15" fill="#8d9fac" text-anchor="middle">local terminal · example</text>
+ <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="22">
+ <text x="60" y="226" fill="#d6e8f0">$ treeclasp capture --paths -- node --test</text>
+ <text x="60" y="261" fill="#d6e8f0">$ treeclasp verify</text>
+ <text x="60" y="294" fill="#62e8b5">FRESH</text><text x="157" y="294" fill="#9eabb5">· HEAD, index and worktree match</text>
+ <text x="60" y="331" fill="#8096a4"># a tracked file is edited after the check</text>
+ <text x="60" y="365" fill="#d6e8f0">$ treeclasp verify</text>
+ <text x="60" y="393" fill="#ffae70">STALE</text><text x="157" y="393" fill="#d6e8f0">· changed: tree</text>
+ </g>
+</svg>

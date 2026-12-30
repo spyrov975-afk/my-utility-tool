@@ -2,6 +2,8 @@
 
 **Tie your test result to the exact Git working tree.**
 
+![TreeClasp example: capture a test, verify freshness, detect an edit](docs/treeclasp-preview.svg)
+
 An agent tells you “all tests pass.” Then it edits another file. Did those tests cover the code you're about to merge? TreeClasp takes a compact fingerprint of your Git HEAD, staged changes, and current file bytes. Optionally run one explicit check, record its result and detect changes during that check. Verify later without running any receipt-provided commands or uploading your code.
 
 ```
@@ -29,7 +31,7 @@ npm pack
 npm install --global ./treeclasp-0.1.0.tgz
 ```
 
-Or run `node /path/to/treeclasp/bin/treeclasp.js` directly. The npm registry name is reserved only once actually published; see the repository release for the available distribution method.
+Or run `node /path/to/treeclasp/bin/treeclasp.js` directly. This v0.1.0 is distributed as GitHub source. It is not yet published on the npm registry.
 
 ## Use
 

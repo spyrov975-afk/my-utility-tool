@@ -1,1 +1,41 @@
-{"name":"treeclasp","version":"0.1.0","description":"Local-first Git change receipts: snapshot, run a check, verify freshness without replaying commands or uploading code.","type":"module","engines":{"node":">=20"},"bin":{"treeclasp":"bin/treeclasp.js"},"exports":"./src/index.js","files":["bin","src","README.md","LICENSE","SECURITY.md","CONTRIBUTING.md","examples"],"scripts":{"test":"node --test","demo":"node examples/demo.js"},"license":"MIT","repository":{"type":"git","url":"git+https://github.com/spyrov975-afk/my-utility-tool.git"},"keywords":["git","ai","coding-agent","verification","ci","developer-tools","receipt"]}
+{
+  "name": "treeclasp",
+  "version": "0.1.0",
+  "description": "Local-first Git change receipts: snapshot, run a check, verify freshness without replaying commands or uploading code.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "treeclasp": "bin/treeclasp.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "examples",
+    "docs/treeclasp-preview.svg"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.js"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/spyrov975-afk/my-utility-tool.git"
+  },
+  "keywords": [
+    "git",
+    "ai",
+    "coding-agent",
+    "verification",
+    "ci",
+    "developer-tools",
+    "receipt"
+  ]
+}
